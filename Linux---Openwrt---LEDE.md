@@ -11,8 +11,8 @@
 
 2、**v2ctl** ——配置文件转换工具
 
-使用方法：v2ctl config < file_format_path-1 > file_format_path-2
+使用方法：`v2ctl config < file_format_path-1 > file_format_path-2` _#注意不要漏掉符号_ “ < ” 和 “ > ”
 
-**file_format_path-1**：该处应该填写 json 文件的文件路径
+**`file_format_path-1`**：该处应该填写 json 文件的文件路径
 
-**file_format_path-2**：该处应该填写 pb 文件的文件路径
+**`file_format_path-2`**：该处应该填写 pb 文件的文件路径
